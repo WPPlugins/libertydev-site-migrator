@@ -1,0 +1,891 @@
+/**
+ * LibertyDev Site Migrator — Official Brand Palette & Bilingual (RTL + LTR) Stylesheet
+ *
+ * Brand Palette:
+ * - Executive Dark Surface: #0B1524
+ * - Architectural Navy:     #10243C
+ * - Engineering Copper:     #E07020
+ * - Isometric Steel:        #94A3B8
+ * - Crisp Slate White:      #F8FAFC
+ */
+
+.ldsm-wrap {
+	max-width: 1020px;
+	margin: 24px auto 52px;
+	padding: 0 16px;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Arabic", Tahoma, sans-serif;
+	color: #10243C;
+	box-sizing: border-box;
+}
+
+.ldsm-wrap *,
+.ldsm-wrap *::before,
+.ldsm-wrap *::after {
+	box-sizing: border-box;
+}
+
+.ldsm-ltr {
+	direction: ltr;
+	unicode-bidi: embed;
+	display: inline-block;
+}
+
+/* Executive Dark LibertyDev Header */
+.ldsm-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 22px;
+	flex-wrap: wrap;
+	background: linear-gradient(135deg, #0B1524 0%, #10243C 100%);
+	border: 1px solid #1e3a5f;
+	border-bottom: 3px solid #E07020;
+	border-radius: 16px;
+	padding: 24px 28px;
+	box-shadow: 0 10px 28px rgba(11, 21, 36, 0.16);
+	margin-bottom: 20px;
+	color: #F8FAFC;
+}
+
+.ldsm-header-brand {
+	display: flex;
+	align-items: flex-start;
+	gap: 20px;
+	flex: 1;
+	min-width: 280px;
+	flex-wrap: wrap;
+}
+
+.ldsm-brand-lockup {
+	height: 44px;
+	width: auto;
+	flex-shrink: 0;
+	display: block;
+}
+
+.ldsm-brand-copy {
+	flex: 1;
+	min-width: 240px;
+}
+
+.ldsm-title-row {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex-wrap: wrap;
+}
+
+.ldsm-title {
+	margin: 0;
+	padding: 0;
+	font-size: 19px;
+	font-weight: 700;
+	color: #F8FAFC;
+	line-height: 1.3;
+}
+
+.ldsm-badge {
+	display: inline-flex;
+	align-items: center;
+	background: rgba(224, 112, 32, 0.16);
+	color: #fb923c;
+	border: 1px solid rgba(224, 112, 32, 0.45);
+	font-size: 11.5px;
+	font-weight: 600;
+	padding: 3px 10px;
+	border-radius: 999px;
+}
+
+.ldsm-subtitle {
+	margin: 7px 0 0;
+	color: #cbd5e1;
+	font-size: 13px;
+	line-height: 1.6;
+}
+
+.ldsm-header-actions {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex-wrap: wrap;
+}
+
+.ldsm-env-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	background: rgba(248, 250, 252, 0.08);
+	border: 1px solid rgba(148, 163, 184, 0.25);
+	border-radius: 8px;
+	padding: 6px 12px;
+	font-size: 12px;
+	font-weight: 500;
+	color: #e2e8f0;
+	direction: ltr;
+}
+
+.ldsm-dot {
+	color: #E07020;
+}
+
+.ldsm-btn-header-ghost {
+	background: rgba(255, 255, 255, 0.1);
+	color: #F8FAFC;
+	border: 1px solid rgba(248, 250, 252, 0.22);
+	padding: 7px 14px;
+	font-size: 12.5px;
+}
+
+.ldsm-btn-header-ghost:hover {
+	background: rgba(224, 112, 32, 0.25);
+	border-color: #E07020;
+	color: #ffffff;
+}
+
+/* Navigation Tabs */
+.ldsm-tabs {
+	display: flex;
+	gap: 6px;
+	margin-bottom: 18px;
+	border-bottom: 1px solid #cbd5e1;
+	flex-wrap: wrap;
+}
+
+.ldsm-tab {
+	appearance: none;
+	background: transparent;
+	border: none;
+	border-bottom: 3px solid transparent;
+	padding: 12px 18px;
+	font-size: 14px;
+	font-weight: 600;
+	color: #475569;
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+	border-radius: 8px 8px 0 0;
+}
+
+.ldsm-tab:hover {
+	color: #10243C;
+	background: rgba(255, 255, 255, 0.65);
+}
+
+.ldsm-tab.is-active {
+	color: #10243C;
+	border-bottom-color: #E07020;
+	background: #ffffff;
+}
+
+.ldsm-tab.is-active .dashicons {
+	color: #E07020;
+}
+
+.ldsm-tab-count {
+	background: #e2e8f0;
+	color: #10243C;
+	font-size: 11.5px;
+	font-weight: 700;
+	padding: 1px 8px;
+	border-radius: 999px;
+}
+
+.ldsm-tab.is-active .ldsm-tab-count {
+	background: #ffedd5;
+	color: #c2410c;
+}
+
+/* Cards */
+.ldsm-card {
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-radius: 14px;
+	padding: 26px;
+	box-shadow: 0 2px 10px rgba(16, 36, 60, 0.04);
+	margin-bottom: 20px;
+}
+
+.ldsm-card-head {
+	margin-bottom: 22px;
+	padding-bottom: 16px;
+	border-bottom: 1px solid #f1f5f9;
+}
+
+.ldsm-card-head h2 {
+	margin: 0 0 6px;
+	font-size: 18px;
+	font-weight: 700;
+	color: #10243C;
+}
+
+.ldsm-card-head p {
+	margin: 0;
+	color: #475569;
+	font-size: 13.5px;
+	line-height: 1.6;
+}
+
+.ldsm-section-block {
+	margin-bottom: 24px;
+}
+
+.ldsm-section-subtitle {
+	font-size: 14.5px;
+	font-weight: 700;
+	margin: 0 0 12px;
+	color: #10243C;
+}
+
+.ldsm-muted-note {
+	margin: -6px 0 12px;
+	font-size: 12.5px;
+	color: #64748b;
+	line-height: 1.5;
+}
+
+/* Checkboxes & Switches */
+.ldsm-checkbox-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+	gap: 10px;
+}
+
+.ldsm-check-item {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+	padding: 11px 14px;
+	background: #F8FAFC;
+	border: 1px solid #e2e8f0;
+	border-radius: 10px;
+	cursor: pointer;
+	font-size: 13.5px;
+	color: #10243C;
+	line-height: 1.45;
+	transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.ldsm-check-item:hover {
+	border-color: #cbd5e1;
+	background: #f1f5f9;
+}
+
+.ldsm-check-item input[type="checkbox"] {
+	margin: 2px 0 0;
+	flex-shrink: 0;
+}
+
+.ldsm-switch-card {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 14px 18px;
+	background: #fff7ed;
+	border: 1px solid #fed7aa;
+	border-radius: 12px;
+	cursor: pointer;
+}
+
+.ldsm-switch-title {
+	font-size: 14.5px;
+	font-weight: 700;
+	color: #10243C;
+}
+
+/* Form Controls & Schedule Layout */
+.ldsm-manual-backup-bar {
+	display: flex;
+	align-items: flex-end;
+	gap: 14px;
+	flex-wrap: wrap;
+}
+
+.ldsm-field-grow {
+	flex: 1;
+	min-width: 240px;
+}
+
+.ldsm-field-label {
+	display: block;
+	font-size: 13px;
+	font-weight: 600;
+	color: #10243C;
+	margin-bottom: 6px;
+}
+
+.ldsm-input,
+.ldsm-select {
+	width: 100%;
+	min-height: 40px;
+	padding: 8px 12px;
+	border: 1px solid #cbd5e1;
+	border-radius: 8px;
+	font-size: 13.5px;
+	color: #10243C;
+	background: #ffffff;
+}
+
+.ldsm-input:focus,
+.ldsm-select:focus {
+	border-color: #E07020;
+	box-shadow: 0 0 0 2px rgba(224, 112, 32, 0.15);
+	outline: none;
+}
+
+.ldsm-form-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+	gap: 16px;
+	margin-bottom: 24px;
+}
+
+.ldsm-sched-status-strip {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 12px;
+	margin-bottom: 20px;
+}
+
+.ldsm-email-notify-row {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+.ldsm-flex-1 {
+	flex: 1;
+	min-width: 260px;
+}
+
+.ldsm-email-input {
+	max-width: 320px;
+}
+
+/* Custom Find & Replace Rows */
+.ldsm-replace-list {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	margin-bottom: 12px;
+}
+
+.ldsm-replace-row {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex-wrap: wrap;
+}
+
+.ldsm-replace-row input[type="text"] {
+	flex: 1;
+	min-width: 190px;
+	padding: 8px 12px;
+	border: 1px solid #cbd5e1;
+	border-radius: 8px;
+	font-size: 13.5px;
+}
+
+.ldsm-remove-row-btn {
+	background: #fee2e2;
+	color: #b91c1c;
+	border: 1px solid #fecaca;
+	border-radius: 8px;
+	width: 34px;
+	height: 34px;
+	cursor: pointer;
+	font-size: 18px;
+	line-height: 1;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+
+/* Buttons */
+.ldsm-btn {
+	appearance: none;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	padding: 9px 16px;
+	font-size: 13.5px;
+	font-weight: 600;
+	border-radius: 9px;
+	border: 1px solid transparent;
+	cursor: pointer;
+	text-decoration: none;
+	transition: all 0.15s ease;
+	line-height: 1.3;
+}
+
+.ldsm-btn:disabled {
+	opacity: 0.55;
+	cursor: not-allowed;
+}
+
+.ldsm-btn .dashicons {
+	font-size: 17px;
+	width: 17px;
+	height: 17px;
+}
+
+.ldsm-btn-lg {
+	padding: 12px 22px;
+	font-size: 14.5px;
+}
+
+.ldsm-btn-primary {
+	background: #E07020;
+	color: #ffffff;
+	box-shadow: 0 3px 10px rgba(224, 112, 32, 0.25);
+}
+
+.ldsm-btn-primary:hover,
+.ldsm-btn-primary:focus {
+	background: #c85f16;
+	color: #ffffff;
+}
+
+.ldsm-btn-navy {
+	background: #10243C;
+	color: #ffffff;
+}
+
+.ldsm-btn-navy:hover {
+	background: #0B1524;
+	color: #ffffff;
+}
+
+.ldsm-btn-success {
+	background: #059669;
+	color: #ffffff;
+	box-shadow: 0 3px 10px rgba(5, 150, 105, 0.2);
+}
+
+.ldsm-btn-success:hover,
+.ldsm-btn-success:focus {
+	background: #047857;
+	color: #ffffff;
+}
+
+.ldsm-btn-secondary {
+	background: #F8FAFC;
+	color: #10243C;
+	border-color: #cbd5e1;
+}
+
+.ldsm-btn-secondary:hover {
+	background: #f1f5f9;
+	color: #0B1524;
+}
+
+.ldsm-btn-danger-outline {
+	background: #ffffff;
+	color: #dc2626;
+	border-color: #fca5a5;
+	padding: 7px 14px;
+	font-size: 12.5px;
+}
+
+.ldsm-btn-danger-outline:hover {
+	background: #fef2f2;
+}
+
+.ldsm-btn-sm {
+	padding: 6px 11px;
+	font-size: 12px;
+	border-radius: 7px;
+}
+
+.ldsm-card-footer {
+	padding-top: 18px;
+	border-top: 1px solid #f1f5f9;
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+.ldsm-footer-split {
+	justify-content: space-between;
+}
+
+/* Alerts & Banners */
+.ldsm-alert {
+	display: flex;
+	align-items: flex-start;
+	gap: 12px;
+	padding: 14px 18px;
+	border-radius: 10px;
+	margin-bottom: 18px;
+	font-size: 13.5px;
+	line-height: 1.55;
+}
+
+.ldsm-alert p {
+	margin: 4px 0 0;
+}
+
+.ldsm-alert-warn {
+	background: #fffbeb;
+	border: 1px solid #fde68a;
+	color: #92400e;
+}
+
+.ldsm-alert-error {
+	background: #fef2f2;
+	border: 1px solid #fecaca;
+	color: #991b1b;
+}
+
+.ldsm-alert-success {
+	background: #ecfdf5;
+	border: 1px solid #a7f3d0;
+	color: #065f46;
+	font-weight: 600;
+}
+
+.ldsm-alert-close {
+	margin-inline-start: auto;
+	background: transparent;
+	border: none;
+	font-size: 20px;
+	line-height: 1;
+	color: inherit;
+	cursor: pointer;
+}
+
+.ldsm-success-box {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	flex-wrap: wrap;
+	background: #ecfdf5;
+	border: 1px solid #a7f3d0;
+	border-radius: 12px;
+	padding: 18px 20px;
+	margin-bottom: 20px;
+}
+
+.ldsm-success-icon {
+	width: 42px;
+	height: 42px;
+	border-radius: 50%;
+	background: #10b981;
+	color: #ffffff;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+}
+
+.ldsm-success-body {
+	flex: 1;
+	min-width: 220px;
+}
+
+.ldsm-success-body h3 {
+	margin: 0 0 4px;
+	font-size: 15.5px;
+	color: #065f46;
+}
+
+.ldsm-success-body p {
+	margin: 0;
+	font-size: 13px;
+	color: #047857;
+}
+
+.ldsm-complete-btns {
+	display: flex;
+	gap: 10px;
+	flex-wrap: wrap;
+}
+
+/* Dropzone */
+.ldsm-dropzone {
+	border: 2px dashed #94A3B8;
+	background: #F8FAFC;
+	border-radius: 14px;
+	padding: 42px 24px;
+	text-align: center;
+	cursor: pointer;
+	transition: all 0.18s ease;
+}
+
+.ldsm-dropzone:hover,
+.ldsm-dropzone.is-dragover {
+	background: #fff7ed;
+	border-color: #E07020;
+}
+
+.ldsm-dropzone-icon {
+	width: 56px;
+	height: 56px;
+	margin: 0 auto 14px;
+	border-radius: 50%;
+	background: #ffedd5;
+	color: #E07020;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.ldsm-dropzone-icon .dashicons {
+	font-size: 28px;
+	width: 28px;
+	height: 28px;
+}
+
+.ldsm-dropzone h3 {
+	margin: 0 0 6px;
+	font-size: 16.5px;
+	color: #10243C;
+}
+
+.ldsm-dropzone p {
+	margin: 0 0 18px;
+	font-size: 13px;
+	color: #64748b;
+}
+
+.ldsm-center-note {
+	text-align: center;
+	font-size: 12.5px;
+	color: #64748b;
+	margin: 12px 0 0;
+}
+
+/* Inspection & Stat Cards */
+.ldsm-inspect-box {
+	background: #F8FAFC;
+	border: 1px solid #cbd5e1;
+	border-radius: 12px;
+	padding: 22px;
+	margin-top: 12px;
+}
+
+.ldsm-inspect-heading {
+	margin: 0 0 16px;
+	font-size: 16px;
+	font-weight: 700;
+	color: #10243C;
+}
+
+.ldsm-inspect-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+	gap: 12px;
+	margin-bottom: 18px;
+}
+
+.ldsm-stat-item {
+	background: #F8FAFC;
+	border: 1px solid #e2e8f0;
+	border-radius: 10px;
+	padding: 12px 14px;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.ldsm-stat-label {
+	font-size: 12px;
+	color: #64748b;
+}
+
+.ldsm-stat-value {
+	font-size: 13.5px;
+	color: #10243C;
+	word-break: break-all;
+}
+
+.ldsm-inspect-options {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	margin-bottom: 20px;
+}
+
+.ldsm-inspect-actions {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+/* Progress Card */
+.ldsm-progress-card {
+	border-color: #fdba74;
+	background: linear-gradient(180deg, #ffffff 0%, #fff7ed 100%);
+}
+
+.ldsm-progress-top {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	margin-bottom: 12px;
+}
+
+.ldsm-progress-title {
+	margin: 0;
+	font-size: 16px;
+	font-weight: 700;
+	color: #10243C;
+}
+
+.ldsm-progress-detail {
+	margin: 4px 0 0;
+	font-size: 12.5px;
+	color: #475569;
+	direction: ltr;
+	display: inline-block;
+}
+
+.ldsm-progress-pct {
+	font-size: 22px;
+	font-weight: 800;
+	color: #E07020;
+	font-variant-numeric: tabular-nums;
+}
+
+.ldsm-progress-track {
+	width: 100%;
+	height: 12px;
+	background: #e2e8f0;
+	border-radius: 999px;
+	overflow: hidden;
+	margin-bottom: 14px;
+}
+
+.ldsm-progress-fill {
+	height: 100%;
+	background: linear-gradient(90deg, #10243C 0%, #E07020 50%, #10243C 100%);
+	background-size: 200% 100%;
+	border-radius: 999px;
+	transition: width 0.25s ease;
+	animation: ldsmShimmer 2.2s linear infinite;
+}
+
+@keyframes ldsmShimmer {
+	0% { background-position: 200% 0; }
+	100% { background-position: -200% 0; }
+}
+
+.ldsm-retry-note {
+	background: #fffbeb;
+	color: #b45309;
+	border: 1px solid #fde68a;
+	padding: 8px 12px;
+	border-radius: 8px;
+	font-size: 12.5px;
+	margin-bottom: 12px;
+}
+
+.ldsm-progress-footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+.ldsm-mini-log {
+	font-size: 12px;
+	color: #64748b;
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+/* Backups Vault Table & Pills */
+.ldsm-table-wrap {
+	overflow-x: auto;
+}
+
+.ldsm-table {
+	width: 100%;
+	border-collapse: collapse;
+	text-align: start;
+	font-size: 13.5px;
+}
+
+.ldsm-table th {
+	background: #F8FAFC;
+	color: #475569;
+	font-weight: 600;
+	padding: 12px 14px;
+	border-bottom: 1px solid #e2e8f0;
+	text-align: start;
+}
+
+.ldsm-table td {
+	padding: 14px;
+	border-bottom: 1px solid #f1f5f9;
+	vertical-align: middle;
+	color: #10243C;
+}
+
+.ldsm-table tr:last-child td {
+	border-bottom: none;
+}
+
+.ldsm-note-sub {
+	display: block;
+	font-size: 12px;
+	color: #64748b;
+	margin-top: 3px;
+}
+
+.ldsm-type-pill {
+	display: inline-block;
+	padding: 3px 9px;
+	border-radius: 999px;
+	font-size: 11.5px;
+	font-weight: 600;
+}
+
+.ldsm-type-manual {
+	background: #dbeafe;
+	color: #1e40af;
+}
+
+.ldsm-type-scheduled {
+	background: #dcfce7;
+	color: #166534;
+}
+
+.ldsm-type-export {
+	background: #ffedd5;
+	color: #9a3412;
+}
+
+.ldsm-status-on {
+	color: #059669;
+}
+
+.ldsm-status-off {
+	color: #64748b;
+}
+
+.ldsm-row-actions {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.ldsm-empty-state {
+	padding: 36px 20px;
+	text-align: center;
+	color: #64748b;
+	font-size: 14px;
+	background: #F8FAFC;
+	border-radius: 10px;
+}
+
+[hidden] {
+	display: none !important;
+}
